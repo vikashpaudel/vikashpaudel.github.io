@@ -6,7 +6,7 @@
     <title>Dr. Vikash Paudel | Best Dermatologist in Kathmandu | Skin &amp; Hair Specialist Services</title>
     <meta name="description" content="Discover specialized dermatology services by Dr. Vikash Paudel in Kathmandu. Expert care for acne, hair loss, STI treatment, cosmetic dermatology, and skin surgery.">
 
-    <!-- SEO Meta Tags -->
+    <!-- SEO Meta Tags -->Eczema & Atopic Dermatitis
     <meta name="keywords" content="dermatology services Kathmandu, skin treatment Nepal, acne treatment, cosmetic dermatology, hair loss treatment, STI treatment Nepal, skin surgery, laser treatment, chemical peel, botox Nepal">
     <meta name="author" content="Dr. Vikash Paudel">
 
@@ -1740,10 +1740,10 @@
                         </a>
                     </article>
 
-                    <!-- Eczema & Psoriasis -->
+                    <!-- Eczema & Atopic Dermatitis  -->
                     <article class="service-card reveal" data-category="medical">
                         <div class="service-icon" aria-hidden="true"><i class="fas fa-wind"></i></div>
-                        <h3 class="service-title" data-en="Eczema &amp; Psoriasis" data-np="एक्जिमा र सोरायसिस">Eczema &amp; Psoriasis</h3>
+                        <h3 class="service-title" data-en="Eczema &amp; Psoriasis" data-np="एक्जिमा र एटोपिक डर्माटाईटिस् ">Eczema &amp; Psoriasis</h3>
                         <p class="service-description"
                            data-en="Advanced management of chronic skin conditions with proven therapies."
                            data-np="प्रमाणित उपचारका साथ पुरानो छाला रोगहरूको उन्नत व्यवस्थापन।">
