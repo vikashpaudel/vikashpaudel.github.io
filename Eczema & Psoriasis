@@ -1759,6 +1759,25 @@
                         </a>
                     </article>
 
+                    <!-- Psoriasis -->
+                    <article class="service-card reveal" data-category="medical">
+                        <div class="service-icon" aria-hidden="true"><i class="fas fa-wind"></i></div>
+                        <h3 class="service-title" data-en="Psoriasis &amp; Pustular Psoriasis" data-np="सोरायासिस र उपचार ">Psoriasis &amp; Psoriasis</h3>
+                        <p class="service-description"
+                           data-en="Advanced management of Psoriasis with proven therapies."
+                           data-np="प्रमाणित उपचारका साथ पुरानो छाला रोगहरूको उन्नत व्यवस्थापन।">
+                            Advanced management of chronic skin conditions like Psoriasis
+                        </p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-en="Latest treatment options" data-np="नवीनतम उपचार">Latest treatments</span></li>
+                            <li><i class="fas fa-check" aria-hidden="true"></i> <span data-en="Symptom relief" data-np="लक्षण राहत">Symptom relief</span></li>
+                        </ul>
+                        <a href="psoriasis.html" class="service-link">
+                            <span data-en="Learn More" data-np="थप जान्नुहोस्">Learn More</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                      </article>
+
                     <!-- Melasma & Pigmentation -->
                     <article class="service-card reveal" data-category="medical">
                         <div class="service-icon" aria-hidden="true"><i class="fas fa-tint"></i></div>
