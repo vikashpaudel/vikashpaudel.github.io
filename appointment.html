@@ -13,11 +13,11 @@
   <meta property="og:title" content="Book a Dermatology Appointment | Dr. Vikash Paudel">
   <meta property="og:description" content="Request an appointment with Dr. Vikash Paudel, dermatologist and venereologist in Nepal. Visit Elite Health Clinic, Shankhamul or Dhangadhi, or book online for skin, hair and STI concerns.">
   <meta property="og:url" content="https://www.vikashpaudel.com.np/appointment.html">
-  <meta property="og:image" content="https://www.vikashpaudel.com.np/Vikash Paudel3.webp">
+  <meta property="og:image" content="https://www.vikashpaudel.com.np/Vikash Paudel.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Book a Dermatology Appointment | Dr. Vikash Paudel">
   <meta name="twitter:description" content="Request an appointment with Dr. Vikash Paudel, dermatologist and venereologist in Nepal. Visit Elite Health Clinic, Shankhamul or Dhangadhi, or book online for skin, hair and STI concerns.">
-  <meta name="twitter:image" content="https://www.vikashpaudel.com.np/Vikash Paudel3.webp">
+  <meta name="twitter:image" content="https://www.vikashpaudel.com.np/Vikash Paudel.webp">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -1285,6 +1285,13 @@
       .navbar-container { padding-inline: .45rem; }
       .navbar .nav-controls { gap: .15rem; }
     }
+    .appointment-faq { margin-top: 1.5rem; }
+    .appointment-faq h2 { font-size: 1.35rem; margin-bottom: .75rem; }
+    .appointment-faq details + details { border-top: 1px solid rgba(100, 116, 139, .35); }
+    .appointment-faq summary { cursor: pointer; font-weight: 600; padding: .8rem 0; }
+    .appointment-faq summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .appointment-faq details p { margin: 0 0 .85rem; line-height: 1.6; }
+    .context-banner p { margin: 0; }
   </style>
 </head>
 <body>
@@ -1341,7 +1348,7 @@
         </div>
       </div>
       <div class="doctor-photo">
-        <img src="Vikash Paudel3.webp" alt="Dr. Vikash Paudel — Consultant Dermatologist">
+        <img src="Vikash Paudel.webp" alt="Dr. Vikash Paudel — Consultant Dermatologist">
       </div>
     </section>
 
@@ -1384,7 +1391,7 @@
 <section class="appointment-search info-card" id="appointment-search" aria-labelledby="appointment-search-title">
 <h2 id="appointment-search-title" data-en="Find a Skin Doctor, Clinic or Treatment" data-np="छाला रोग विशेषज्ञ, क्लिनिक वा उपचार खोज्नुहोस्">Find a Skin Doctor, Clinic or Treatment</h2>
 <p data-en="Looking for a dermatologist near me or comparing the best dermatologist in Kathmandu or Nepal for your needs? Review qualifications, clinic locations, consultation fees and available services before requesting an appointment." data-np="नजिकको छाला रोग विशेषज्ञ खोज्दै हुनुहुन्छ? अपोइन्टमेन्ट लिनुअघि चिकित्सकको योग्यता, क्लिनिक स्थान, शुल्क र सेवाहरू हेर्नुहोस्।">Looking for a dermatologist near me or comparing the best dermatologist in Kathmandu or Nepal for your needs? Review qualifications, clinic locations, consultation fees and available services before requesting an appointment.</p>
-<p data-en="For skin hospital or skin clinic searches, choose the appropriate clinic below; specialist hospital care may require referral." data-np="अस्पतालको विशेष सेवा आवश्यक परेमा रेफर गर्न सकिन्छ।">For skin hospital or skin clinic searches, choose the appropriate clinic below; specialist hospital care may require referral.</p><form id="bookingSearchForm" role="search" class="booking-search-form">
+<p data-en="Visit Elite Health Clinic in Lalitpur, Shankhamul Healthcare in Kathmandu or Shubharambha Skin Centre in Dhangadhi. For skin hospital or skin clinic searches, choose the appropriate clinic below; specialist hospital care may require referral." data-np="ललितपुरको एलिट हेल्थ क्लिनिक, काठमाडौंको शंखमुल हेल्थकेयर वा धनगढीको शुभारम्भ स्किन सेन्टरमा परामर्श लिन सक्नुहुन्छ। अस्पतालको विशेष सेवा आवश्यक परेमा रेफर गर्न सकिन्छ।">Visit Elite Health Clinic in Lalitpur, Shankhamul Healthcare in Kathmandu or Shubharambha Skin Centre in Dhangadhi. For skin hospital or skin clinic searches, choose the appropriate clinic below; specialist hospital care may require referral.</p><form id="bookingSearchForm" role="search" class="booking-search-form">
 <label for="bookingSearchInput" class="form-label" data-en="Search appointment topics" data-np="अपोइन्टमेन्टका विषय खोज्नुहोस्">Search appointment topics</label>
 <div class="booking-search-row"><input class="form-input" type="search" id="bookingSearchInput" maxlength="120" autocomplete="off" placeholder="e.g., dermatologist near me, hair loss, STI" data-en-placeholder="e.g., dermatologist near me, hair loss, STI" data-np-placeholder="उदा., छाला रोग, कपाल, यौन रोग"><button class="btn btn-primary" type="submit"><i class="fas fa-search" aria-hidden="true"></i><span data-en="Search" data-np="खोज्नुहोस्">Search</span></button></div></form>
 <p id="bookingSearchStatus" class="helper-text" role="status" aria-live="polite"></p>
@@ -1396,14 +1403,14 @@
         <div class="form-card" id="appointment-form">
           <div class="form-header">
             <h2 data-en="Request a Skin, Hair or Sexual Health Consultation" data-np="छाला, कपाल वा यौन स्वास्थ्य परामर्शको अनुरोध फारम">Request a Skin, Hair or Sexual Health Consultation</h2>
-            <p data-en="Submit your preferred date and time below. Our team confirms availability within 24 hours via SMS, WhatsApp, or email." data-np="तल आफ्नो मनपर्ने मिति र समय पठाउनुहोस्। हाम्रो टोलीले २४ घण्टा भित्र एसएमएस, ह्वाट्सएप वा इमेल मार्फत उपलब्धता पुष्टि गर्नेछ।">
-              Submit your preferred date and time below. Our team confirms availability within 24 hours via SMS, WhatsApp, or email.
-            </p>
+            <p data-en="Complete the form below and our team will contact you within 24 hours by SMS, WhatsApp, or email to confirm your appointment or offer another available time." data-np="तलको फारम भर्नुहोस्। हाम्रो टोलीले २४ घण्टाभित्र एसएमएस, ह्वाट्सएप वा इमेलमार्फत सम्पर्क गरी तपाईंको समय पुष्टि गर्नेछ वा अर्को उपलब्ध समय सुझाउनेछ।">Complete the form below and our team will contact you within 24 hours by SMS, WhatsApp, or email to confirm your appointment or offer another available time.</p>
           </div>
 
           <div class="form-body">
             <div id="form-status" role="status" aria-live="polite"></div>
             <div class="context-banner"><span data-en="This is a routine appointment request, not an emergency service. For severe symptoms or a medical emergency, seek immediate in-person care." data-np="यो नियमित अपोइन्टमेन्ट अनुरोध हो, आकस्मिक सेवा होइन। गम्भीर लक्षण वा आकस्मिक अवस्थामा तुरुन्त अस्पतालमा जानुहोस्।">This is a routine appointment request, not an emergency service. For severe symptoms or a medical emergency, seek immediate in-person care.</span></div>
+
+            <div class="context-banner"><p data-en="For a private concern, choose “Confidential Reasons” and discuss the details directly with the doctor. The booking team receives your contact details and selected category through EmailJS. Please keep symptoms, medical reports, and photos out of this form." data-np="गोप्य विषयका लागि “गोप्य कारण” छान्नुहोस् र विस्तृत कुरा चिकित्सकसँगै गर्नुहोस्। अपोइन्टमेन्ट मिलाउन तपाईंको सम्पर्क विवरण र छानिएको विकल्प EmailJS मार्फत बुकिङ टोलीलाई पठाइन्छ। कृपया यो फारममा लक्षण, स्वास्थ्य रिपोर्ट वा फोटो नराख्नुहोस्।">For a private concern, choose “Confidential Reasons” and discuss the details directly with the doctor. The booking team receives your contact details and selected category through EmailJS. Please keep symptoms, medical reports, and photos out of this form.</p></div>
 
             <form class="appointment-form" id="appointmentForm" novalidate>
               <!-- Step 1: Consultation Type -->
@@ -1615,6 +1622,37 @@
             </form>
           </div>
         </div>
+        <section class="info-card appointment-faq" id="appointment-faq" aria-labelledby="appointment-faq-title">
+          <h2 id="appointment-faq-title"><span data-en="Frequently Asked Questions" data-np="प्रायः सोधिने प्रश्नहरू">Frequently Asked Questions</span></h2>
+          <details>
+            <summary data-en="How will I know my appointment is confirmed?" data-np="मेरो अपोइन्टमेन्ट पुष्टि भएको कसरी थाहा पाउने?">How will I know my appointment is confirmed?</summary>
+            <p data-en="Your booking is confirmed once our team sends you the exact date and time, along with clinic directions or video-call instructions. If you have not heard from us within 24 hours, contact +977-9825207253 on WhatsApp." data-np="हाम्रो टोलीले निश्चित मिति र समयसँगै क्लिनिक पुग्ने बाटो वा भिडियो कलको जानकारी पठाएपछि अपोइन्टमेन्ट पुष्टि हुन्छ। २४ घण्टाभित्र जवाफ नआएमा +977-9825207253 मा ह्वाट्सएप गर्नुहोस्।">Your booking is confirmed once our team sends you the exact date and time, along with clinic directions or video-call instructions. If you have not heard from us within 24 hours, contact +977-9825207253 on WhatsApp.</p>
+          </details>
+          <details>
+            <summary data-en="What are the consultation fees and when do I pay?" data-np="परामर्श शुल्क कति हो र कहिले तिर्नुपर्छ?">What are the consultation fees and when do I pay?</summary>
+            <p data-en="An in-person consultation costs NPR 800–2,000, depending on the clinic. Online consultations cost NPR 1,000 within Nepal and USD 25 abroad. For online visits, pay after your slot is confirmed and before the consultation. For clinic visits, pay at reception." data-np="प्रत्यक्ष परामर्श शुल्क क्लिनिकअनुसार रु. ८००–२,००० हुन्छ। अनलाइन परामर्श शुल्क नेपालभित्र रु. १,००० र विदेशबाट अमेरिकी डलर २५ हो। अनलाइन परामर्शको शुल्क समय पुष्टि भएपछि र परामर्शअघि तिर्नुहोस्। क्लिनिकमा भने रिसेप्सनमा तिर्नुहोस्।">An in-person consultation costs NPR 800–2,000, depending on the clinic. Online consultations cost NPR 1,000 within Nepal and USD 25 abroad. For online visits, pay after your slot is confirmed and before the consultation. For clinic visits, pay at reception.</p>
+          </details>
+          <details>
+            <summary data-en="Can I book online from abroad?" data-np="विदेशबाट अनलाइन परामर्श लिन मिल्छ?">Can I book online from abroad?</summary>
+            <p data-en="Yes. Select Online Teledermatology, enter your country or time zone, and include the country code with your phone number. The time options are shown in Nepal time (UTC+5:45). The clinic will share video-call instructions after confirmation." data-np="मिल्छ। “अनलाइन टेलिडर्माटोलोजी” छानेर आफ्नो देश वा समय क्षेत्र लेख्नुहोस् र फोन नम्बरमा देशको कोड राख्नुहोस्। फारममा देखाइएका समय नेपाल समय (UTC+5:45) अनुसार हुन्। समय पुष्टि भएपछि क्लिनिकले भिडियो कलको जानकारी पठाउनेछ।">Yes. Select Online Teledermatology, enter your country or time zone, and include the country code with your phone number. The time options are shown in Nepal time (UTC+5:45). The clinic will share video-call instructions after confirmation.</p>
+          </details>
+          <details>
+            <summary data-en="What should I prepare for my consultation?" data-np="परामर्शका लागि के तयार राख्ने?">What should I prepare for my consultation?</summary>
+            <p data-en="Have your current skin or hair products, medicines, and relevant prescriptions or test reports handy. For a video visit, use a well-lit, private space. If photos are needed, ask the clinic how to share them after confirmation." data-np="हाल प्रयोग गरिरहेका छाला वा कपालका उत्पादन, औषधि, सान्दर्भिक प्रेस्क्रिप्सन र परीक्षण रिपोर्ट तयार राख्नुहोस्। भिडियो परामर्शका लागि उज्यालो र गोप्य ठाउँ रोज्नुहोस्। फोटो आवश्यक भएमा समय पुष्टि भएपछि कसरी पठाउने भनेर क्लिनिकलाई सोध्नुहोस्।">Have your current skin or hair products, medicines, and relevant prescriptions or test reports handy. For a video visit, use a well-lit, private space. If photos are needed, ask the clinic how to share them after confirmation.</p>
+          </details>
+          <details>
+            <summary data-en="What if I need an in-person examination?" data-np="प्रत्यक्ष जाँच आवश्यक परे के गर्ने?">What if I need an in-person examination?</summary>
+            <p data-en="The doctor may recommend an in-person visit if your concern needs a physical examination, a test, or a procedure." data-np="तपाईंको समस्याका लागि प्रत्यक्ष जाँच, परीक्षण वा कुनै प्रक्रिया आवश्यक भए चिकित्सकले क्लिनिकमा आउन सुझाव दिन सक्नुहुन्छ।">The doctor may recommend an in-person visit if your concern needs a physical examination, a test, or a procedure.</p>
+          </details>
+          <details>
+            <summary data-en="Can I book without describing a sensitive concern?" data-np="गोप्य समस्याको विवरण नदिई समय लिन मिल्छ?">Can I book without describing a sensitive concern?</summary>
+            <p data-en="Yes. Select Confidential Reasons and discuss the details directly with the doctor during your visit." data-np="मिल्छ। “गोप्य कारण” छान्नुहोस् र परामर्शको समयमा विस्तृत कुरा चिकित्सकसँगै गर्नुहोस्।">Yes. Select Confidential Reasons and discuss the details directly with the doctor during your visit.</p>
+          </details>
+          <details>
+            <summary data-en="How can I reschedule or cancel?" data-np="समय सार्न वा रद्द गर्न के गर्ने?">How can I reschedule or cancel?</summary>
+            <p data-en="Reply to your confirmation message or contact the booking desk as soon as possible. Include your name and appointment date and time." data-np="पुष्टि सन्देशमा जवाफ दिनुहोस् वा सकेसम्म चाँडै बुकिङ टोलीलाई सम्पर्क गर्नुहोस्। आफ्नो नाम र अपोइन्टमेन्टको मिति तथा समय उल्लेख गर्नुहोस्।">Reply to your confirmation message or contact the booking desk as soon as possible. Include your name and appointment date and time.</p>
+          </details>
+        </section>
       </div>
 
       <!-- Right Column - Information Sidebar -->
