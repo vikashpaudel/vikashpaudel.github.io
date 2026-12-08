@@ -1,11 +1,53 @@
-d<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Book Appointment | Dr. Vikash Paudel — Consultant Dermatologist in Nepal</title>
-  <meta name="description" content="Request an in-person dermatology appointment in Kathmandu, Lalitpur, or Dhangadhi, or book an online teledermatology consultation with Dr. Vikash Paudel. All requests are subject to confirmation.">
-  <link rel="canonical" href="https://vikashpaudel.com.np/appointment.html">
+  <title>Book Dermatologist Appointment in Kathmandu, Lalitpur &amp; Dhangadhi | Dr. Vikash Paudel</title>
+  <meta name="description" content="Request an appointment with Dr. Vikash Paudel, dermatologist and venereologist in Nepal. Visit Elite Health Clinic, Shankhamul or Dhangadhi, or book online for skin, hair and STI concerns.">
+  <link rel="canonical" href="https://www.vikashpaudel.com.np/appointment.html">
+  <meta name="author" content="Dr. Vikash Paudel">
+  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="Dr Vikash Paudel, Dr Vikash Poudel, dermatologist Kathmandu, dermatologist Lalitpur, dermatologist Dhangadhi, Elite Health Clinic, skin doctor Kathmandu, hair specialist doctor in Kathmandu, venereologist in Kathmandu, psoriasis treatment in Nepal, online dermatologist Nepal, छाला रोग विशेषज्ञ काठमाडौं, ट्राइकोमोनिएसिस">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Book a Dermatology Appointment | Dr. Vikash Paudel">
+  <meta property="og:description" content="Request an appointment with Dr. Vikash Paudel, dermatologist and venereologist in Nepal. Visit Elite Health Clinic, Shankhamul or Dhangadhi, or book online for skin, hair and STI concerns.">
+  <meta property="og:url" content="https://www.vikashpaudel.com.np/appointment.html">
+  <meta property="og:image" content="https://www.vikashpaudel.com.np/dr-vikash-paudel-profile.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Book a Dermatology Appointment | Dr. Vikash Paudel">
+  <meta name="twitter:description" content="Request an appointment with Dr. Vikash Paudel, dermatologist and venereologist in Nepal. Visit Elite Health Clinic, Shankhamul or Dhangadhi, or book online for skin, hair and STI concerns.">
+  <meta name="twitter:image" content="https://www.vikashpaudel.com.np/dr-vikash-paudel-profile.webp">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Book Dermatologist Appointment in Kathmandu, Lalitpur & Dhangadhi | Dr. Vikash Paudel",
+  "description": "Request an appointment with Dr. Vikash Paudel, dermatologist and venereologist in Nepal. Visit Elite Health Clinic, Shankhamul or Dhangadhi, or book online for skin, hair and STI concerns.",
+  "url": "https://www.vikashpaudel.com.np/appointment.html",
+  "inLanguage": [
+    "en",
+    "ne"
+  ],
+  "about": {
+    "@type": "Person",
+    "name": "Dr. Vikash Paudel",
+    "alternateName": [
+      "Dr. Vikash Poudel",
+      "Dr. Bikash Poudel",
+      "डा. विकास पौडेल"
+    ],
+    "jobTitle": "Consultant Dermatologist and Venereologist",
+    "url": "https://www.vikashpaudel.com.np/",
+    "sameAs": [
+      "https://www.linkedin.com/in/vikash-paudel-89598324"
+    ]
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Dr. Vikash Paudel",
+    "url": "https://www.vikashpaudel.com.np/"
+  }
+}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,7 +60,7 @@ d<!DOCTYPE html>
       --primary-dark: #061F36;
       --primary-soft: #F3F9FC;
       --accent: #007A82;
-      --accent-light: #008C9
+      --accent-light: #008C95;
       --accent-soft: #DDF4F4;
       --background: #FFFFFF;
       --background-alt: #F6FAFC;
@@ -1031,6 +1073,110 @@ d<!DOCTYPE html>
         transition-duration: 0.01ms !important;
       }
     }
+    .appointment-search { margin-bottom: 2rem; }
+    .appointment-search > p { margin: .65rem 0; color: var(--foreground-light); }
+    .booking-search-form { margin-top: 1rem; }
+    .booking-search-row { display: flex; gap: .65rem; align-items: stretch; }
+    .booking-search-row .btn { width: auto; flex-shrink: 0; min-height: 48px; }
+    .booking-search-results { list-style: none; display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: .55rem; margin: .85rem 0; }
+    .booking-search-results a { display: block; padding: .65rem .8rem; border: 1px solid var(--border-light); border-radius: 8px; color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+    .booking-search-results li[hidden], #notesGroup[hidden] { display: none !important; }
+    .booking-search-results a:focus-visible { outline: 3px solid var(--accent); }
+    @media(max-width: 560px) { .booking-search-row { flex-direction: column; } .booking-search-row .btn { width: 100%; } }
+
+    /* Responsive single-row navigation — desktop and compact mobile header */
+    .navbar-container {
+      max-width: 1440px;
+      padding: .65rem clamp(.75rem, 2vw, 1.75rem);
+      flex-wrap: nowrap;
+      justify-content: flex-start;
+      gap: clamp(.3rem, .8vw, .85rem);
+    }
+    .navbar .navbar-logo {
+      flex: 0 0 auto;
+      padding: .25rem 0;
+      gap: .45rem;
+      white-space: nowrap;
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 1.45vw, 1.25rem);
+      color: var(--primary);
+      background: transparent;
+    }
+    .navbar .navbar-logo:hover { font-weight: 400; }
+    .navbar-logo i { font-size: 1.15rem; }
+    .navbar .nav-controls { flex: 0 0 auto; gap: .3rem; }
+    .navbar .language-toggle {
+      white-space: nowrap;
+      min-height: 44px;
+      padding: .4rem .55rem;
+      font-size: .82rem;
+    }
+    .navbar #primaryNavList {
+      display: flex;
+      flex: 1 1 auto;
+      justify-content: flex-end;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: .1rem;
+      min-width: 0;
+    }
+    .navbar #primaryNavList li { flex: 0 0 auto; }
+    .navbar #primaryNavList a {
+      white-space: nowrap;
+      min-height: 44px;
+      padding: .5rem clamp(.28rem, .54vw, .7rem);
+      font-size: clamp(.77rem, .96vw, .91rem);
+    }
+    .navbar #primaryNavList a.book-now-btn {
+      padding: .5rem clamp(.55rem, .8vw, 1rem) !important;
+      gap: .35rem;
+    }
+    .navbar a:focus-visible, .navbar button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    @media (max-width: 1150px) {
+      .navbar-container { flex-wrap: wrap; justify-content: space-between; gap: .35rem; }
+      .navbar .nav-controls { margin-left: auto; }
+      .navbar .mobile-menu-btn { display: inline-flex; flex-shrink: 0; }
+      .navbar #primaryNavList { display: none; }
+      .navbar #primaryNavList.open {
+        display: flex;
+        flex: 0 0 100%;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        width: 100%;
+        max-height: 68vh;
+        max-height: 68dvh;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: .5rem .15rem .65rem;
+        border-top: 1px solid var(--border-light);
+      }
+      .navbar #primaryNavList a { width: 100%; padding: .65rem .85rem; font-size: .95rem; border-radius: 8px; }
+      .navbar #primaryNavList a.book-now-btn { justify-content: center; }
+    }
+    @media (max-width: 480px) {
+      .navbar-container { padding: .45rem .65rem; gap: .25rem; }
+      .navbar .navbar-logo { font-size: 1rem; gap: .3rem; }
+      .navbar-logo i { font-size: 1rem; }
+      .navbar .nav-controls { gap: .25rem; }
+      .navbar .language-toggle { padding: .35rem .45rem; font-size: .77rem; }
+      .navbar .nav-search { width: 44px; padding: 0; justify-content: center; }
+      .navbar .nav-search span {
+        position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+        overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+      }
+      .navbar #languageToggle { min-width: 44px; justify-content: center; }
+      .navbar #languageToggle i { display: none; }
+    }
+    /* Keep narrow-screen form controls within the available column width. */
+    @media (max-width: 420px) {
+      .form-row { grid-template-columns: minmax(0, 1fr); }
+      .booking-grid { grid-template-columns: minmax(0, 1fr); }
+      .form-input, .form-select, .form-textarea, .booking-search-row { min-width: 0; }
+    }
   </style>
 </head>
 <body>
@@ -1043,6 +1189,7 @@ d<!DOCTYPE html>
       </a>
 
       <div class="nav-controls">
+        <a href="#appointment-search" class="language-toggle nav-search" aria-label="Search appointment topics"><i class="fas fa-search" aria-hidden="true"></i><span data-en="Search" data-np="खोज">Search</span></a>
         <button type="button" class="language-toggle" id="languageToggle" aria-label="Switch language between English and Nepali">
           <i class="fas fa-globe" aria-hidden="true"></i>
           <span data-en="नेपाली" data-np="English">नेपाली</span>
@@ -1072,17 +1219,13 @@ d<!DOCTYPE html>
     <!-- Hero Section -->
     <section class="booking-hero">
       <div class="hero-content">
-        <h1 data-en="Request an Appointment" data-np="छाला तथा याैन रोग परामर्शको लागि अनुरोध गर्नुहोस्">
-          Request a Dermatology Appointment
-        </h1>
+        <h1 data-en="Book a Dermatologist Appointment in Kathmandu, Lalitpur or Dhangadhi" data-np="काठमाडौं, ललितपुर वा धनगढीमा छाला तथा यौन रोग विशेषज्ञको परामर्श लिनुहोस्">Book a Dermatologist Appointment in Kathmandu, Lalitpur or Dhangadhi</h1>
         <p class="subhead" data-en="Choose an in-person clinic visit in Nepal (Kathmandu, Lalitpur, or Dhangadhi) or an online teledermatology consultation from anywhere." data-np="नेपालका क्लिनिकहरू (काठमाडौं, ललितपुर, वा धनगढी) मा प्रत्यक्ष भेटघाट वा जहाँसुकैबाट अनलाइन टेलिडर्माटोलोजी परामर्श छनौट गर्नुहोस्।">
           Choose an in-person clinic visit in Nepal (Kathmandu, Lalitpur, or Dhangadhi) or an online teledermatology consultation from anywhere.
         </p>
         <div class="doctor-desc">
           <i class="fas fa-user-md" aria-hidden="true"></i>
-          <span data-en="Dr. Vikash Paudel (MD Dermatology, NMC Reg. #9111) is a board-certified Consultant Dermatologist with over 10 years of clinical experience in acne, hair disorders, pigmentation, skin surgery, and aesthetic dermatology." data-np="डा. विकास पौडेल (एमडी डर्माटोलोजी, एनएमसी दर्ता नं. ९१११) १० वर्षभन्दा बढी अनुभव भएका बोर्ड-प्रमाणित छाला रोग विशेषज्ञ हुनुहुन्छ, जसले डन्डिफोर, कपालको समस्या, चायापोतो, छाला शल्यक्रिया र एस्थेटिक डर्माटोलोजीमा उपचार प्रदान गर्नुहुन्छ।">
-            Dr. Vikash Paudel (MD Dermatology, NMC Reg. #9111) is a board-certified Consultant Dermatologist with over 10 years of clinical experience in acne, hair disorders, pigmentation, skin surgery, and aesthetic dermatology.
-          </span>
+          <span data-en="Dr. Vikash Paudel (MD Dermatology, NMC Reg. #9111) is a consultant dermatologist and venereologist in Nepal with over 10 years of clinical experience in acne, hair and scalp disorders, pigmentation, psoriasis, sexually transmitted infections (STIs), skin surgery and aesthetic dermatology." data-np="डा. विकास पौडेल (एमडी डर्माटोलोजी, एनएमसी दर्ता नं. ९१११) १० वर्षभन्दा बढी अनुभव भएका छाला तथा यौन रोग विशेषज्ञ हुनुहुन्छ। उहाँले डन्डिफोर, कपाल तथा टाउकोको समस्या, चायापोतो, सोरायसिस, यौनसञ्चारित संक्रमण, छाला शल्यक्रिया र सौन्दर्यसम्बन्धी परामर्श प्रदान गर्नुहुन्छ।">Dr. Vikash Paudel (MD Dermatology, NMC Reg. #9111) is a consultant dermatologist and venereologist in Nepal with over 10 years of clinical experience in acne, hair and scalp disorders, pigmentation, psoriasis, sexually transmitted infections (STIs), skin surgery and aesthetic dermatology.</span>
         </div>
         <div class="hero-trust-pill">
           <i class="fas fa-star" aria-hidden="true"></i>
@@ -1108,7 +1251,7 @@ d<!DOCTYPE html>
         <i class="fas fa-clock" aria-hidden="true"></i>
         <div class="fact-content">
           <div class="fact-label" data-en="OPD Hours (NPT)" data-np="ओपीडी समय (NPT)">OPD Hours (NPT)</div>
-          <div class="fact-value" data-en="Sun–Fri: 12:00 PM – 7:00 PM" data-np="आइत–शुक्र: साँझ १२:०० – ७:००">Sun–Fri: 4:00 PM – 7:00 PM</div>
+          <div class="fact-value" data-en="Sun–Fri: 4:00 PM – 7:00 PM" data-np="आइत–शुक्र: साँझ ४:०० – ७:००">Sun–Fri: 4:00 PM – 7:00 PM</div>
           <div class="fact-sub" data-en="Sat: 9:00 AM – 5:00 PM (Dhangadhi only)" data-np="शनि: बिहान ९:०० – साँझ ५:०० (धनगढी मात्र)">Sat: 9:00 AM – 5:00 PM (Dhangadhi only)</div>
         </div>
       </div>
@@ -1130,15 +1273,21 @@ d<!DOCTYPE html>
       </div>
     </section>
 
+<section class="appointment-search info-card" id="appointment-search" aria-labelledby="appointment-search-title">
+<h2 id="appointment-search-title" data-en="Find a Skin Doctor, Clinic or Treatment" data-np="छाला रोग विशेषज्ञ, क्लिनिक वा उपचार खोज्नुहोस्">Find a Skin Doctor, Clinic or Treatment</h2>
+<p data-en="Looking for a dermatologist near me or comparing the best dermatologist in Kathmandu or Nepal for your needs? Review qualifications, clinic locations, consultation fees and available services before requesting an appointment." data-np="नजिकको छाला रोग विशेषज्ञ खोज्दै हुनुहुन्छ? अपोइन्टमेन्ट लिनुअघि चिकित्सकको योग्यता, क्लिनिक स्थान, शुल्क र सेवाहरू हेर्नुहोस्।">Looking for a dermatologist near me or comparing the best dermatologist in Kathmandu or Nepal for your needs? Review qualifications, clinic locations, consultation fees and available services before requesting an appointment.</p>
+<p data-en="Visit Elite Health Clinic in Lalitpur, Shankhamul Healthcare in Kathmandu or Shubharambha Skin Centre in Dhangadhi. For skin hospital or skin clinic searches, choose the appropriate clinic below; specialist hospital care may require referral." data-np="ललितपुरको एलिट हेल्थ क्लिनिक, काठमाडौंको शंखमुल हेल्थकेयर वा धनगढीको शुभारम्भ स्किन सेन्टरमा परामर्श लिन सक्नुहुन्छ। अस्पतालको विशेष सेवा आवश्यक परेमा रेफर गर्न सकिन्छ।">Visit Elite Health Clinic in Lalitpur, Shankhamul Healthcare in Kathmandu or Shubharambha Skin Centre in Dhangadhi. For skin hospital or skin clinic searches, choose the appropriate clinic below; specialist hospital care may require referral.</p><form id="bookingSearchForm" role="search" class="booking-search-form">
+<label for="bookingSearchInput" class="form-label" data-en="Search appointment topics" data-np="अपोइन्टमेन्टका विषय खोज्नुहोस्">Search appointment topics</label>
+<div class="booking-search-row"><input class="form-input" type="search" id="bookingSearchInput" maxlength="120" autocomplete="off" placeholder="e.g., dermatologist near me, hair loss, STI" data-en-placeholder="e.g., dermatologist near me, hair loss, STI" data-np-placeholder="उदा., छाला रोग, कपाल, यौन रोग"><button class="btn btn-primary" type="submit"><i class="fas fa-search" aria-hidden="true"></i><span data-en="Search" data-np="खोज्नुहोस्">Search</span></button></div></form>
+<p id="bookingSearchStatus" class="helper-text" role="status" aria-live="polite"></p>
+<ul id="bookingSearchResults" class="booking-search-results"><li data-search-aliases="dr vikash poudel|dermatologist near me|dr vikash paudel|dermatologist kathmandu|best dermatologist in kathmandu|best dermatologist kathmandu|vikash paudel|skin hospital near me|dr vikash paudel dermatologist|skin doctor kathmandu|best skin doctor in kathmandu|best skin hospital in kathmandu|dermatologist lalitpur|skin doctor in kathmandu|dr bikash poudel|dermatologist in kathmandu|dermatologist|best dermatologist in nepal|top skin doctor in kathmandu|best dermatologist in lalitpur|best dermatologist|skin doctor lalitpur|who is the best skin doctor in nepal|best dermatologist near me|who is the best dermatologist in nepal|skin specialist near me|dermatologist in nepal|best skin doctor kathmandu|top dermatologist in nepal|dermatologist dhangadhi|dermatologist nepal|dermatology near me|nepal dermatologist|छाला रोग विशेषज्ञ काठमाडौं"><a href="#appointment-form" data-en="Find a dermatologist near you in Kathmandu, Lalitpur or Dhangadhi" data-np="काठमाडौं, ललितपुर वा धनगढीमा छाला रोग विशेषज्ञ">Find a dermatologist near you in Kathmandu, Lalitpur or Dhangadhi</a></li><li data-search-aliases="elite health clinic|skin hospital near me|skin clinic lalitpur|skin clinic near me|skin hospital|skin clinic kathmandu|skin clinic|elite health clinic lalitpur|nepal skin hospital|elite skin clinic|skin hospital dhangadhi|skincare hospital near me|shankhamul|shubharambha|lagankhel|धनगढी"><a href="#clinicSelectGroup" data-en="Skin clinic locations and contact details" data-np="छाला क्लिनिकको स्थान र सम्पर्क">Skin clinic locations and contact details</a></li><li data-search-aliases="hair specialist doctor in kathmandu|hair dermatologist near me|hair fall|alopecia|कपाल"><a href="hair.html" data-en="Hair loss and scalp treatment" data-np="कपाल झर्ने तथा टाउकोको उपचार">Hair loss and scalp treatment</a></li><li data-search-aliases="venereologist in kathmandu|ट्राइकोमोनिएसिस|sti|std|sexual problems|sexual dysfunction|trichomoniasis|syphilis|herpes|यौन रोग"><a href="sti.html" data-en="Sexual health and STI information" data-np="यौन स्वास्थ्य तथा यौन रोगसम्बन्धी जानकारी">Sexual health and STI information</a></li><li data-search-aliases="psoriasis treatment in nepal|psoriasis|सोरायसिस"><a href="psoriasis.html" data-en="Psoriasis treatment in Nepal" data-np="नेपालमा सोरायसिस उपचार">Psoriasis treatment in Nepal</a></li><li data-search-aliases="acne|pimples|skincare|डन्डिफोर"><a href="acne.html" data-en="Acne treatment and skin care" data-np="डन्डिफोर उपचार तथा छालाको हेरचाह">Acne treatment and skin care</a></li><li data-search-aliases="confidential reasons|private consultation|sexual health|गोप्य"><a href="#reasonForVisit" data-en="Confidential consultation request" data-np="गोप्य परामर्श अनुरोध">Confidential consultation request</a></li><li data-search-aliases="online dermatologist|teledermatology|fee|payment|consultation|अनलाइन|शुल्क"><a href="#fees" data-en="Consultation fees and online appointments" data-np="परामर्श शुल्क तथा अनलाइन सेवा">Consultation fees and online appointments</a></li></ul><p class="helper-text"><span data-en="Search stays on this page. Do not enter personal or medical details. For full website text search, use the homepage search." data-np="खोज यसै पृष्ठमा हुन्छ। व्यक्तिगत वा स्वास्थ्य विवरण नराख्नुहोस्। वेबसाइटभर खोज्न गृहपृष्ठको खोज प्रयोग गर्नुहोस्।">Search stays on this page. Do not enter personal or medical details. For full website text search, use the homepage search.</span></p><a href="index.html#site-search" data-en="Search the full website →" data-np="सम्पूर्ण वेबसाइट खोज्नुहोस् →">Search the full website →</a></section>
     <!-- Split Screen Layout -->
     <div class="booking-grid">
       <!-- Left Column - Appointment Form -->
       <div>
         <div class="form-card" id="appointment-form">
           <div class="form-header">
-            <h2 data-en="Step-by-Step Appointment Request" data-np="अपोइन्टमेन्ट अनुरोध फारम">
-              Step-by-Step Appointment Request
-            </h2>
+            <h2 data-en="Request a Skin, Hair or Sexual Health Consultation" data-np="छाला, कपाल वा यौन स्वास्थ्य परामर्शको अनुरोध फारम">Request a Skin, Hair or Sexual Health Consultation</h2>
             <p data-en="Submit your preferred date and time below. Our team confirms availability within 24 hours via SMS, WhatsApp, or email." data-np="तल आफ्नो मनपर्ने मिति र समय पठाउनुहोस्। हाम्रो टोलीले २४ घण्टा भित्र एसएमएस, ह्वाट्सएप वा इमेल मार्फत उपलब्धता पुष्टि गर्नेछ।">
               Submit your preferred date and time below. Our team confirms availability within 24 hours via SMS, WhatsApp, or email.
             </p>
@@ -1146,6 +1295,7 @@ d<!DOCTYPE html>
 
           <div class="form-body">
             <div id="form-status" role="status" aria-live="polite"></div>
+            <div class="context-banner"><span data-en="This is a routine appointment request, not an emergency service. For severe symptoms or a medical emergency, seek immediate in-person care." data-np="यो नियमित अपोइन्टमेन्ट अनुरोध हो, आकस्मिक सेवा होइन। गम्भीर लक्षण वा आकस्मिक अवस्थामा तुरुन्त अस्पतालमा जानुहोस्।">This is a routine appointment request, not an emergency service. For severe symptoms or a medical emergency, seek immediate in-person care.</span></div>
 
             <form class="appointment-form" id="appointmentForm" novalidate>
               <!-- Step 1: Consultation Type -->
@@ -1302,29 +1452,34 @@ d<!DOCTYPE html>
                     <span data-en="Primary Concern" data-np="मुख्य समस्या">Primary Concern</span>
                     <span class="required-star" aria-hidden="true">*</span>
                   </label>
-                  <select id="reasonForVisit" name="reasonForVisit" required class="form-select">
+                  <select id="reasonForVisit" name="reasonForVisit" required class="form-select" aria-describedby="reasonPrivacy">
                     <option value="" data-en="Select primary concern..." data-np="मुख्य समस्या छनौट गर्नुहोस्...">Select primary concern...</option>
                     <option value="Acne Treatment" data-en="Acne Treatment" data-np="डन्डिफोर (एक्ने) उपचार">Acne Treatment</option>
                     <option value="Hair Disorder" data-en="Hair Loss / Scalp Disorder" data-np="कपाल झर्ने / टाउकोको समस्या">Hair Loss / Scalp Disorder</option>
                     <option value="Pigmentation Issues" data-en="Pigmentation / Melasma" data-np="चायापोतो / रंगत सम्बन्धी समस्या">Pigmentation / Melasma</option>
-                    <option value="Sexually Transmitted Diseases" data-en="STI/Sexual Transmitted Disease" data-np="यौन रोग> Sexually Transmitted Infections/ Sexual Dysfuctions</option>
+                    <option value="Sexually Transmitted Diseases" data-en="Sexually Transmitted Infections / Diseases (STI / STD)" data-np="यौनसञ्चारित संक्रमण / यौन रोग (STI / STD)">Sexually Transmitted Infections / Diseases (STI / STD)</option>
+                    <option value="Sexual Health Concerns" data-en="Sexual Problems / Sexual Health Concerns" data-np="यौन समस्या / यौन स्वास्थ्यसम्बन्धी परामर्श">Sexual Problems / Sexual Health Concerns</option>
+                    <option value="Confidential Reasons" data-en="Confidential Reasons — Prefer to Discuss with Doctor" data-np="गोप्य कारण — चिकित्सकसँग मात्र छलफल गर्न चाहन्छु">Confidential Reasons — Prefer to Discuss with Doctor</option>
+                    <option value="Psoriasis or Eczema" data-en="Psoriasis / Eczema / Chronic Skin Disease" data-np="सोरायसिस / एक्जिमा / दीर्घकालीन छाला रोग">Psoriasis / Eczema / Chronic Skin Disease</option>
+                    <option value="Skincare Consultation" data-en="Skincare Products / Sunscreen Consultation" data-np="छालाको हेरचाह / सनस्क्रिनसम्बन्धी परामर्श">Skincare Products / Sunscreen Consultation</option>
                     <option value="Skin Rash or Infection" data-en="Skin Rash, Allergy, or Infection" data-np="छालाको एलर्जी, दाग वा संक्रमण">Skin Rash, Allergy, or Infection</option>
                     <option value="Aesthetic Dermatology" data-en="Aesthetic Dermatology" data-np="एस्थेटिक डर्माटोलोजी">Aesthetic Dermatology</option>
                     <option value="Skin Surgery Consultation" data-en="Skin Surgery / Mole / Cyst Evaluation" data-np="छाला शल्यक्रिया / कोठी जाँच">Skin Surgery / Mole / Cyst Evaluation</option>
                     <option value="General Consultation" data-en="General Skin Consultation / Follow-up" data-np="सामान्य छाला परामर्श / फलो-अप">General Skin Consultation / Follow-up</option>
                     <option value="Other" data-en="Other" data-np="अन्य">Other</option>
                   </select>
+                  <p id="reasonPrivacy" class="helper-text"><i class="fas fa-lock" aria-hidden="true"></i><span data-en="You may select Confidential Reasons without describing your symptoms. The selected category is sent to the booking team via email; discuss sensitive details directly with the doctor." data-np="लक्षण नखुलाई गोप्य कारण रोज्न सक्नुहुन्छ। छानिएको कारण इमेलमार्फत अपोइन्टमेन्ट टोलीलाई पठाइन्छ; संवेदनशील विवरण चिकित्सकसँग मात्र छलफल गर्नुहोस्।">You may select Confidential Reasons without describing your symptoms. The selected category is sent to the booking team via email; discuss sensitive details directly with the doctor.</span></p>
                 </div>
 
-                <div class="form-group">
+                <div class="form-group" id="notesGroup">
                   <label for="additionalInfo" class="form-label">
                     <span data-en="Brief Notes or Questions" data-np="संक्षिप्त विवरण वा प्रश्नहरू">Brief Notes or Questions</span>
                     <span class="optional-tag" data-en="(Optional)" data-np="(ऐच्छिक)">(Optional)</span>
                   </label>
-                  <textarea id="additionalInfo" name="additionalInfo" rows="3" class="form-textarea" placeholder="Briefly describe duration or symptoms. Please do not paste links to sensitive photos here—we will share secure photo instructions once your slot is confirmed." data-en-placeholder="Briefly describe duration or symptoms. Please do not paste links to sensitive photos here—we will share secure photo instructions once your slot is confirmed." data-np-placeholder="लक्षण वा समय अवधि छोटकरीमा लेख्नुहोस्। कृपया यहाँ संवेदनशील फोटोको लिङ्क नराख्नुहोस्—समय पुष्टि भएपछि सुरक्षित रूपमा फोटो पठाउने तरिका जानकारी दिइनेछ।"></textarea>
+                  <textarea id="additionalInfo" name="additionalInfo" rows="3" maxlength="500" class="form-textarea" placeholder="Optional: share only non-sensitive scheduling notes. Do not enter intimate details, photo links or medical reports." data-en-placeholder="Optional: share only non-sensitive scheduling notes. Do not enter intimate details, photo links or medical reports." data-np-placeholder="ऐच्छिक: समय मिलाउन आवश्यक सामान्य जानकारी मात्र लेख्नुहोस्। संवेदनशील विवरण, फोटोको लिङ्क वा मेडिकल रिपोर्ट नराख्नुहोस्।"></textarea>
                   <div class="helper-text">
                     <i class="fas fa-shield-alt" aria-hidden="true"></i>
-                    <span data-en="Privacy note: Clinical photographs are only requested via secure WhatsApp/Viber after your appointment time is confirmed." data-np="गोपनीयता जानकारी: समय पुष्टि भएपछि मात्र सुरक्षित ह्वाट्सएप/भाइबर मार्फत क्लिनिकल फोटो मागिनेछ।">Privacy note: Clinical photographs are only requested via secure WhatsApp/Viber after your appointment time is confirmed.</span>
+                    <span data-en="Please do not send sensitive photographs or clinical documents through this form. Ask the clinic about appropriate ways to share them after confirmation." data-np="कृपया यस फारममार्फत संवेदनशील फोटो वा स्वास्थ्यसम्बन्धी कागजात नपठाउनुहोस्। समय पुष्टि भएपछि उपयुक्त माध्यमबारे क्लिनिकसँग सोध्नुहोस्।">Please do not send sensitive photographs or clinical documents through this form. Ask the clinic about appropriate ways to share them after confirmation.</span>
                   </div>
                 </div>
               </div>
@@ -1333,9 +1488,7 @@ d<!DOCTYPE html>
               <div class="checkbox-group">
                 <input type="checkbox" id="consent" name="consent" required class="checkbox-input">
                 <label for="consent" class="checkbox-label">
-                  <span data-en="I understand this submits an appointment request (not an instant booking) and consent to sharing my contact and consultation details with Dr. Vikash Paudel's clinic team solely for scheduling and care coordination." data-np="म बुझ्दछु कि यो अपोइन्टमेन्टको अनुरोध मात्र हो (तत्काल पुष्टि होइन) र म मेरो सम्पर्क तथा परामर्श विवरण डा. विकास पौडेलको क्लिनिक टोलीसँग समय तालिका मिलाउनको लागि साझा गर्न सहमत छु।">
-                    I understand this submits an appointment request (not an instant booking) and consent to sharing my contact and consultation details with Dr. Vikash Paudel's clinic team solely for scheduling and care coordination.
-                  </span>
+                  <span data-en="I understand this is an appointment request, not a confirmed booking. I consent to my contact details, selected reason and any optional notes being sent through EmailJS to the clinic team for scheduling and care coordination. I will avoid sharing sensitive clinical details in this form." data-np="यो अपोइन्टमेन्ट अनुरोध मात्र हो, पुष्टि भएको बुकिङ होइन भन्ने बुझ्दछु। समय मिलाउन मेरो सम्पर्क विवरण, छानिएको कारण र ऐच्छिक जानकारी EmailJS मार्फत क्लिनिक टोलीलाई पठाउन सहमत छु। यस फारममा संवेदनशील स्वास्थ्य विवरण राख्ने छैन।">I understand this is an appointment request, not a confirmed booking. I consent to my contact details, selected reason and any optional notes being sent through EmailJS to the clinic team for scheduling and care coordination. I will avoid sharing sensitive clinical details in this form.</span>
                   <span class="required-star" aria-hidden="true">*</span>
                 </label>
               </div>
@@ -1359,7 +1512,7 @@ d<!DOCTYPE html>
       <!-- Right Column - Information Sidebar -->
       <aside class="info-sidebar" aria-label="Clinic Schedules, Fees & Contact Information">
         <!-- Fees & What to Expect Card -->
-        <div class="info-card">
+        <div class="info-card" id="fees">
           <h3><i class="fas fa-receipt" aria-hidden="true"></i> <span data-en="Consultation Fees & Payment" data-np="परामर्श शुल्क र भुक्तानी">Consultation Fees &amp; Payment</span></h3>
           <div class="info-item">
             <i class="fas fa-clinic-medical" aria-hidden="true"></i>
@@ -1529,14 +1682,14 @@ d<!DOCTYPE html>
 
   <script>
     (function() {
-      emailjs.init("NpPYGnVdsqxvzVuyg");
+      if (window.emailjs) emailjs.init("NpPYGnVdsqxvzVuyg");
     })();
 
     let currentLanguage = 'en';
 
     const copyStrings = {
       en: {
-        bannerInPerson: '<strong>In-Person Visit Selected:</strong> Choose your preferred clinic below. Kathmandu &amp; Lalitpur clinics operate <strong>Sun–Fri (12:00 PM – 7:00 PM NPT)</strong>; Dhangadhi operates <strong>Saturdays only (9:00 AM – 5:00 PM NPT)</strong>.',
+        bannerInPerson: '<strong>In-Person Visit Selected:</strong> Choose your preferred clinic below. Kathmandu &amp; Lalitpur clinics operate <strong>Sun–Fri (4:00 PM – 7:00 PM NPT)</strong>; Dhangadhi operates <strong>Saturdays only (9:00 AM – 5:00 PM NPT)</strong>.',
         bannerOnline: '<strong>Online Teledermatology Selected:</strong> Available daily by appointment via WhatsApp/Viber/Video. All times are scheduled in <strong>Nepal Time (NPT, UTC+5:45)</strong>. Payment &amp; photo upload instructions are sent after confirmation.',
         ruleKathmandu: 'Kathmandu & Lalitpur clinics operate Sun–Fri (closed Saturdays).',
         ruleDhangadhi: 'Shubharambha Skin Centre (Dhangadhi) operates on Saturdays only.',
@@ -1562,7 +1715,7 @@ d<!DOCTYPE html>
         sendErrorPrefix: 'We could not send your request automatically. Please try again or message us directly on WhatsApp (+977-9825207253).'
       },
       np: {
-        bannerInPerson: '<strong>प्रत्यक्ष क्लिनिक भेटघाट छनौट गरिएको छ:</strong> तल क्लिनिक छनौट गर्नुहोस्। काठमाडौं र ललितपुर क्लिनिक <strong>आइत–शुक्र (दिनको १२:०० – ७:०० NPT)</strong> र धनगढी क्लिनिक <strong>शनिबार मात्र (बिहान ९:०० – साँझ ५:०० NPT)</strong> खुल्छ।',
+        bannerInPerson: '<strong>प्रत्यक्ष क्लिनिक भेटघाट छनौट गरिएको छ:</strong> तल क्लिनिक छनौट गर्नुहोस्। काठमाडौं र ललितपुर क्लिनिक <strong>आइत–शुक्र (साँझ ४:०० – ७:०० NPT)</strong> र धनगढी क्लिनिक <strong>शनिबार मात्र (बिहान ९:०० – साँझ ५:०० NPT)</strong> खुल्छ।',
         bannerOnline: '<strong>अनलाइन टेलिडर्माटोलोजी छनौट गरिएको छ:</strong> ह्वाट्सएप/भाइबर/भिडियो मार्फत दैनिक उपलब्ध छ। सबै समय <strong>नेपाली समय (NPT, UTC+5:45)</strong> अनुसार तय गरिन्छ। पुष्टि भएपछि भुक्तानी र फोटो पठाउने जानकारी दिइनेछ।',
         ruleKathmandu: 'काठमाडौं र ललितपुर क्लिनिक आइत–शुक्र मात्र खुल्छन् (शनिबार बन्द)।',
         ruleDhangadhi: 'शुभारम्भ स्किन सेन्टर (धनगढी) शनिबार मात्र खुल्छ।',
@@ -1711,7 +1864,9 @@ d<!DOCTYPE html>
       const t = copyStrings[currentLanguage];
 
       clearDateError();
-      if (!selectedDate || mode === 'online') return true;
+      if (!selectedDate) return true;
+      if (selectedDate < nepalToday()) { showDateError(currentLanguage === 'np' ? 'कृपया आज वा त्यसपछिको मिति छान्नुहोस्।' : 'Please choose today or a future date (Nepal time).'); return false; }
+      if (mode === 'online') return true;
 
       const dateObj = new Date(selectedDate + 'T00:00:00');
       const dayOfWeek = dateObj.getDay(); // 6 = Saturday
@@ -1727,6 +1882,30 @@ d<!DOCTYPE html>
       return true;
     }
 
+    function nepalToday() {
+      const parts = new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Kathmandu',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+      const get = type => parts.find(p => p.type === type).value;
+      return `${get('year')}-${get('month')}-${get('day')}`;
+    }
+    function updateReasonPrivacy() {
+      const confidential = document.getElementById('reasonForVisit').value === 'Confidential Reasons';
+      document.getElementById('notesGroup').hidden = confidential;
+      document.getElementById('additionalInfo').disabled = confidential;
+    }
+    function searchBookingTopics() {
+      const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[.]/g,'').replace(/\s+/g,' ').trim();
+      const query = normalize(document.getElementById('bookingSearchInput').value);
+      const items = [...document.querySelectorAll('#bookingSearchResults li')];
+      let count = 0;
+      items.forEach(item => {
+        const link = item.querySelector('a');
+        const haystack = normalize([item.dataset.searchAliases,link.dataset.en,link.dataset.np].join(' '));
+        const match = !query || haystack.includes(query) || query.split(' ').every(word => haystack.includes(word));
+        item.hidden = !match;
+        if (match) count++;
+      });
+      document.getElementById('bookingSearchStatus').textContent = !query ? '' : currentLanguage === 'np' ? `${count} विषय भेटिए।` : `${count} matching topic${count === 1 ? '' : 's'}${count ? '.' : '. Try a shorter search or use the full website search below.'}`;
+    }
     document.addEventListener('DOMContentLoaded', function() {
       const mobileMenuBtn = document.getElementById('mobileMenuBtn');
       const primaryNavList = document.getElementById('primaryNavList');
@@ -1736,18 +1915,35 @@ d<!DOCTYPE html>
       const submitBtn = document.getElementById('submit-btn');
       const formStatus = document.getElementById('form-status');
 
-      // Mobile Navigation Toggle
+      // Mobile navigation: one compact header row, expandable menu.
+      function setMobileMenu(open, restoreFocus = false) {
+        primaryNavList.classList.toggle('open', open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        const icon = mobileMenuBtn.querySelector('i');
+        if (icon) icon.className = open ? 'fas fa-times' : 'fas fa-bars';
+        if (restoreFocus) mobileMenuBtn.focus();
+      }
       mobileMenuBtn.addEventListener('click', function() {
-        const isOpen = primaryNavList.classList.toggle('open');
-        mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+        setMobileMenu(!primaryNavList.classList.contains('open'));
       });
+      primaryNavList.addEventListener('click', event => {
+        if (event.target.closest('a')) setMobileMenu(false);
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && primaryNavList.classList.contains('open')) setMobileMenu(false, true);
+      });
+      document.addEventListener('click', event => {
+        if (!event.target.closest('.navbar') && primaryNavList.classList.contains('open')) setMobileMenu(false);
+      });
+      const desktopNav = window.matchMedia('(min-width: 1151px)');
+      desktopNav.addEventListener('change', () => setMobileMenu(false));
 
       // Set min date to today
-      const today = new Date();
-      const yyyy = today.getFullYear();
-      const mm = String(today.getMonth() + 1).padStart(2, '0');
-      const dd = String(today.getDate()).padStart(2, '0');
-      preferredDateInput.min = `${yyyy}-${mm}-${dd}`;
+      preferredDateInput.min = nepalToday();
+      document.getElementById('reasonForVisit').addEventListener('change', updateReasonPrivacy);
+      document.getElementById('bookingSearchForm').addEventListener('submit', e => { e.preventDefault(); searchBookingTopics(); });
+      document.getElementById('bookingSearchInput').addEventListener('input', searchBookingTopics);
+      updateReasonPrivacy();
 
       // Mode & Clinic Listeners
       document.querySelectorAll('input[name="consultationMode"]').forEach(radio => {
@@ -1772,6 +1968,7 @@ d<!DOCTYPE html>
         });
 
         updateConsultationUI();
+        searchBookingTopics();
       });
 
       function setLoading(isLoading) {
@@ -1801,7 +1998,7 @@ d<!DOCTYPE html>
         const phoneNumber = document.getElementById('phoneNumber').value.trim();
         const emailAddress = document.getElementById('emailAddress').value.trim();
         const reasonForVisit = document.getElementById('reasonForVisit').value;
-        const additionalInfo = document.getElementById('additionalInfo').value.trim();
+        const additionalInfo = reasonForVisit === 'Confidential Reasons' ? '' : document.getElementById('additionalInfo').value.trim();
         const consent = document.getElementById('consent').checked;
 
         if (!fullName || !phoneNumber || !emailAddress || !preferredDate || !preferredTime || !reasonForVisit || !consent || (mode === 'in-person' && !clinicLocation)) {
@@ -1827,6 +2024,11 @@ d<!DOCTYPE html>
           return;
         }
 
+        if (!window.emailjs) {
+          formStatus.textContent = t.sendErrorPrefix;
+          formStatus.scrollIntoView({block:'center'});
+          return;
+        }
         setLoading(true);
         const notesCompiled = [
           mode === 'online' && patientTimezone ? `Patient Time Zone: ${patientTimezone}` : '',
@@ -1858,7 +2060,8 @@ d<!DOCTYPE html>
             formStatus.innerHTML = `<div class="status-message status-success">${t.confirmBody(fullName, clinicLocation, preferredDate, preferredTime)}</div>`;
             formStatus.scrollIntoView({ behavior: 'smooth', block: 'center' });
             appointmentForm.reset();
-            preferredDateInput.min = `${yyyy}-${mm}-${dd}`;
+            preferredDateInput.min = nepalToday();
+            updateReasonPrivacy();
             updateConsultationUI();
           })
           .catch(function(error) {
